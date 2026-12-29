@@ -1,4 +1,4 @@
-# Lot size calculator
+# Forex calculator
 
 Phone-friendly risk calculator for Gold, Silver, EUR/USD, NAS100, ETH/USD, USD/CHF and BTC/USD.
 It uses the same formulas and starting values as the CALCULATOR sheet.
